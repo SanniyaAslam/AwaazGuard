@@ -35,11 +35,11 @@ jobs:
       - name: Install Python packages (CPU torch keeps the job fast)
         run: |
           pip install torch --index-url https://download.pytorch.org/whl/cpu
-          pip install -r requirements.txt -r requirements-serve.txt onnx ruff
+          pip install -r requirements.txt -r requirements-serve.txt onnx ruff "prefect>=3,<4" "sqlalchemy<2.1"
       - name: Lint
         run: ruff check src flows scripts tests --select E9,F63,F7,F82
       - name: Unit + API + gate tests
-        run: pytest -q
+        run: python -m pytest -q
 
   frontend:
     name: Frontend build

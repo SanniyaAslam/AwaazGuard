@@ -1,0 +1,11 @@
+# Prometheus config for watching the LIVE Render app from your own laptop.
+# Replace YOUR-SERVICE.onrender.com with your Render address (no https://, no slash).
+global:
+  scrape_interval: 15s
+  evaluation_interval: 15s
+
+scrape_configs:
+  - job_name: awaazguard
+    scheme: https
+    metrics_path: /metrics
+    static_configs: [{targets: ["YOUR-SERVICE.onrender.com"]}]
