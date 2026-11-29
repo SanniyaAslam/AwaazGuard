@@ -83,4 +83,4 @@ gate:                              # CI model evaluation gate (scripts/model_gat
   n_clips: 300                     # fixed test set: seeded sample of the eval split (unseen attacks)
   seed: 0
   tolerance: 0.01                  # challenger may be at most 1 pp worse than the champion
-  max_eer: 0.35                    # ceiling for the Production model (raise it if your model is weaker)
+  max_eer: 0.01                   # ceiling for the Production model (raise it if your model is weaker)
