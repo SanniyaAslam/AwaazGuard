@@ -8,4 +8,4 @@ scrape_configs:
   - job_name: awaazguard
     scheme: https
     metrics_path: /metrics
-    static_configs: [{targets: ["YOUR-SERVICE.onrender.com"]}]
+    static_configs: [{targets: ["awaazguard-api.onrender.com"]}]
